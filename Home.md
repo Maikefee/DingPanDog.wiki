@@ -38,30 +38,30 @@
 
 
 
-![2](https://github.com/Maikefee/DingPanDog/raw/main/img/2.png)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/2.png" alt="2" width="400" />
 
-![3](https://github.com/Maikefee/DingPanDog/raw/main/img/3.png)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/3.png" alt="3" width="400" />
 
-![4](https://github.com/Maikefee/DingPanDog/raw/main/img/4.png)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/4.png" alt="4" width="400" />
 
-![5](https://github.com/Maikefee/DingPanDog/raw/main/img/5.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/5.jpg" alt="5" width="400" />
 
-![6](https://github.com/Maikefee/DingPanDog/raw/main/img/6.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/6.jpg" alt="6" width="400" />
 
-![7](https://github.com/Maikefee/DingPanDog/raw/main/img/7.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/7.jpg" alt="7" width="400" />
 
-![8](https://github.com/Maikefee/DingPanDog/raw/main/img/8.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/8.jpg" alt="8" width="400" />
 
-![1](https://github.com/Maikefee/DingPanDog/raw/main/img/1.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/1.jpg" alt="1" width="400" />
 
 --------
 
 # 7月左右的实盘记录
 
-![微信图片_2025-08-12_140230_192](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-12_140230_192.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-12_140230_192.jpg" alt="微信图片_2025-08-12_140230_192" width="400" />
 
-![2](https://github.com/Maikefee/DingPanDog/raw/main/img/2.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/2.jpg" alt="2" width="400" />
 
-![3](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004234_533.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004234_533.jpg" alt="3" width="400" />
 
-![微信图片_2025-08-15_004126_922](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004126_922.jpg)![微信图片_2025-08-15_004227_023](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004056_761.jpg)
+<img src="https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004126_922.jpg" alt="微信图片_2025-08-15_004126_922" width="400" /><img src="https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004056_761.jpg" alt="微信图片_2025-08-15_004227_023" width="400" />
