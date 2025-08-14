@@ -1,9 +1,9 @@
-# 我的笔记
+# 我的笔记 | [English](Home-en)
 
 ## 📚 文章目录
-- [1. 策略介绍](策略介绍)
-- [2. 实盘记录](实盘记录)
-- [4. 客户好评](客户好评)
+- [1. 策略介绍](策略介绍) | [Strategy Introduction](策略介绍-en)
+- [2. 实盘记录](实盘记录) | [Live Trading Records](实盘记录-en)
+- [4. 客户好评](客户好评) | [Customer Reviews](客户好评-en)
 
 ---
 
