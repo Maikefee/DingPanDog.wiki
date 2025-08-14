@@ -32,36 +32,36 @@
 
 #### 📹 实盘视频：
 
-[点击观看策略演示视频](../DingPanDog/img/1.MP4)
+[点击观看策略演示视频](https://github.com/Maikefee/DingPanDog/raw/main/img/1.MP4)
 
 
 
 
 
-![2](../DingPanDog/img/2.png)
+![2](https://github.com/Maikefee/DingPanDog/raw/main/img/2.png)
 
-![3](../DingPanDog/img/3.png)
+![3](https://github.com/Maikefee/DingPanDog/raw/main/img/3.png)
 
-![4](../DingPanDog/img/4.png)
+![4](https://github.com/Maikefee/DingPanDog/raw/main/img/4.png)
 
-![5](../DingPanDog/img/5.jpg)
+![5](https://github.com/Maikefee/DingPanDog/raw/main/img/5.jpg)
 
-![6](../DingPanDog/img/6.jpg)
+![6](https://github.com/Maikefee/DingPanDog/raw/main/img/6.jpg)
 
-![7](../DingPanDog/img/7.jpg)
+![7](https://github.com/Maikefee/DingPanDog/raw/main/img/7.jpg)
 
-![8](../DingPanDog/img/8.jpg)
+![8](https://github.com/Maikefee/DingPanDog/raw/main/img/8.jpg)
 
-![1](../DingPanDog/img/1.jpg)
+![1](https://github.com/Maikefee/DingPanDog/raw/main/img/1.jpg)
 
 --------
 
 # 7月左右的实盘记录
 
-![微信图片_2025-08-12_140230_192](../DingPanDog/img/微信图片_2025-08-12_140230_192.jpg)
+![微信图片_2025-08-12_140230_192](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-12_140230_192.jpg)
 
-![2](../DingPanDog/img/2.jpg)
+![2](https://github.com/Maikefee/DingPanDog/raw/main/img/2.jpg)
 
-![3](../DingPanDog/img/微信图片_2025-08-15_004234_533.jpg)
+![3](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004234_533.jpg)
 
-![微信图片_2025-08-15_004126_922](../DingPanDog/img/微信图片_2025-08-15_004126_922.jpg)![微信图片_2025-08-15_004227_023](../DingPanDog/img/微信图片_2025-08-15_004056_761.jpg)
+![微信图片_2025-08-15_004126_922](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004126_922.jpg)![微信图片_2025-08-15_004227_023](https://github.com/Maikefee/DingPanDog/raw/main/img/微信图片_2025-08-15_004056_761.jpg)
