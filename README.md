@@ -20,16 +20,16 @@ DingPanDog is an automated cryptocurrency trading strategy that monitors over 50
 ### 📊 Performance Highlights
 
 | Time Period | Return Rate |
-|-------------|-------------|
-| 3 days | 133% |
-| 8 days | 242% |
-| 17 days | 553% |
+| ----------- | ----------- |
+| 3 days      | 133%        |
+| 8 days      | 242%        |
+| 17 days     | 553%        |
 
 ### 🔗 Quick Links
 
 - **📖 Detailed Documentation**: [DingPanDog Wiki](https://github.com/Maikefee/DingPanDog.wiki)
 - **🌐 Official Website**: https://www.dingpandog.com/
-- **📱 Telegram Contact**: https://t.me/WHOGETBTC
+- **📱 Telegram Contact**: https://t.me/whogotbtc
 - **📱 Telegram Group**: https://t.me/shipanjiankong
 - **💬 WeChat Contact**: rggboom
 
@@ -45,6 +45,7 @@ DingPanDog/
 ### 📸 Demo Images
 
 The `img/` folder contains:
+
 - Live trading screenshots
 - Performance charts
 - Customer feedback
@@ -52,7 +53,7 @@ The `img/` folder contains:
 
 ### 🤝 Contact & Support
 
-- **Telegram Contact**: https://t.me/WHOGETBTC
+- **Telegram Contact**: https://t.me/whogotbtc
 - **Telegram Group**: https://t.me/shipanjiankong
 - **WeChat**: rggboom
 - **Website**: https://www.dingpandog.com/
@@ -75,16 +76,16 @@ The `img/` folder contains:
 ### 📊 历史表现
 
 | 时间段 | 收益率 |
-|--------|--------|
-| 3天 | 133% |
-| 8天 | 242% |
-| 17天 | 553% |
+| ------ | ------ |
+| 3天    | 133%   |
+| 8天    | 242%   |
+| 17天   | 553%   |
 
 ### 🔗 快速链接
 
 - **📖 详细文档**: [盯盘狗Wiki](https://github.com/Maikefee/DingPanDog.wiki)
 - **🌐 官方网站**: https://www.dingpandog.com/
-- **📱 Telegram联系**: https://t.me/WHOGETBTC
+- **📱 Telegram联系**: https://t.me/whogotbtc
 - **📱 Telegram群**: https://t.me/shipanjiankong
 - **💬 微信联系**: rggboom
 
@@ -100,6 +101,7 @@ DingPanDog/
 ### 📸 演示图片
 
 `img/` 文件夹包含：
+
 - 实盘交易截图
 - 收益表现图表
 - 客户反馈
@@ -107,7 +109,7 @@ DingPanDog/
 
 ### 🤝 联系与支持
 
-- **Telegram联系**: https://t.me/WHOGETBTC
+- **Telegram联系**: https://t.me/whogotbtc
 - **Telegram群**: https://t.me/shipanjiankong
 - **微信**: rggboom
 - **官网**: https://www.dingpandog.com/
