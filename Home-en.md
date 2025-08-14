@@ -9,6 +9,8 @@
 
 ### DingPanDog Strategy Official Website: https://www.dingpandog.com/
 
+### Telegram Contact: https://t.me/WHOGETBTC
+
 ### Telegram Group: https://t.me/shipanjiankong
 
 ### Contact WeChat: rggboom, add me to join the group

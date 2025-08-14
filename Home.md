@@ -9,6 +9,8 @@
 
 ### 盯盘狗策略官网：https://www.dingpandog.com/
 
+### 联系TG：https://t.me/WHOGETBTC
+
 ### tg群：https://t.me/shipanjiankong
 
 ### 联系v：rggboom，加我可以拉群

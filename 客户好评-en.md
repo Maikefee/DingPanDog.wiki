@@ -63,5 +63,6 @@ This section will display authentic customer reviews and feedback.
 
 If you're interested in our strategy, feel free to contact us:
 
+- **Telegram Contact**: https://t.me/WHOGETBTC
 - **Telegram Group**: https://t.me/shipanjiankong
 - **WeChat**: rggboom
